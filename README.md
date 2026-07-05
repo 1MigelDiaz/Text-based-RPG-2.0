@@ -6,9 +6,9 @@ Multi classes, OOP, Fstreams, Login system, Loops, Encapsulations, Mob chances
 
 ### Main menu
 ![Menu](text_mainmenu.png)
-### ――――――――――――――――――
+##
 ### Stats
 ![Stats](text_stats.png)
-### ――――――――――――――――――
+##
 ### Shop
 ![Shop](text_shop.png)
